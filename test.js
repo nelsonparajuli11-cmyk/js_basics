@@ -1,1 +1,1 @@
-<AbortController>processing</AbortController>;
+<AbortSignal>promises</AbortSignal>;
